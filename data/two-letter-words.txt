@@ -28,6 +28,7 @@ EN
 ER
 ES
 ET
+EW
 EX
 FA
 GI
@@ -44,6 +45,7 @@ IS
 IT
 JO
 LA
+LI
 LO
 MA
 ME
